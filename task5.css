@@ -1,0 +1,214 @@
+body {
+    padding:0;
+    margin:0;
+    box-sizing: border-bbox;
+  font-family: "poppins" , sans-serif;
+}
+
+nav{
+  background: whitesmoke;
+  color: black;
+  padding: 20px;
+  position: relative;
+  display: flex;
+}
+
+.logo {
+  position: left;
+  top: 10px;
+  left: 20px;
+  display: flex;
+}
+
+.social-icons {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  display: flex;
+}
+.container{
+    width: auto;
+    height: 300px;
+    justify-content: left;
+    align-items: left;
+    color: white;
+    padding: 50px;
+    background-image: linear-gradient(rgba(210, 148, 244, 0.4), rgba(183, 29, 249, 0.8)) , url(pho.jpg);
+}
+
+.button1,.button3 {
+  padding: 10px 20px;
+  width:200px;
+  background-color: white;
+  color: rgba(183, 29, 249, 0.8);
+  margin-top: 10px;
+  border: none;
+  border-radius: 15px;
+}
+.p1{
+    width: auto;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    color: black;
+    padding: 50px;
+    background-color: whitesmoke;
+}
+.Subscribe{
+    font-size: large;
+    width:50%;
+    display: flex;
+}
+.part1{
+    text-align: left;
+    width:99%;
+    justify-content: center;
+    align-items: center;
+    width:50%;
+}
+label{
+    font-size: bold;
+    margin-bottom:20px;
+    
+}
+input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 5px;
+    border-radius: 5px;
+    margin-top: 10px;
+    border-bottom: 2px solid rgb(240, 240, 240);
+
+}
+.button2{
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  margin-top: 10px;
+  border: none;
+  border-radius: 15px;
+
+}
+.p2{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    color: white;
+    justify-content: center;
+    background-color: rgba(183, 29, 249, 0.8);
+
+}
+.Write,.Write2{
+    width: 60%;
+    align-items: center;
+    text-align: left;
+    padding: 50px;
+    margin-bottom: 20px ;
+}
+.Write h1,.Write2 h1{
+    font-size: 50px;
+    width:100%;
+    
+
+}
+.photo1 img{
+    width: 100%;
+    height: 400px;
+}
+
+.p3{
+      width: auto;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    color: black;
+    padding: 50px;
+    background-color: whitesmoke;
+}
+.photo2 img{
+    width: 100%;
+    height: 300px;
+    margin:20px;
+}
+.button4{
+padding: 10px 20px;
+  width:200px;
+  background-color: rgba(183, 29, 249, 0.8);
+  color: white;
+  margin-top: 10px;
+  border: none;
+  border-radius: 15px;
+}
+.p4{
+    width: 100%;
+    height: 400px;
+    color: white;
+    justify-content: center;
+    background-color: rgba(183, 29, 249, 0.8);
+}
+.parent{
+    display: flex;
+    justify-content: center;
+    padding-top: 70px;
+}
+.num1{
+     width: 50%;
+    align-items: center;
+    text-align: left;
+    margin-bottom: 20px ;
+}
+.button5 {
+  padding: 10px 20px;
+  width:200px;
+  margin-left: 75px;
+  background-color: white;
+  color: rgba(183, 29, 249, 0.8);
+  margin-top: 10px;
+  border: none;
+  border-radius: 15px;
+}
+.p5{
+    width: 100%;
+    height: 400px;
+    color: black;
+    justify-content: center;
+    background-color:white;
+    align-items: center;
+}
+.person1{
+    width: 50%;
+    align-items: center;
+    text-align: left;
+    margin: 50px ;
+    display: flex;
+
+}
+.photo3 img{
+    width:150px;
+    height: 150px;
+    margin: 40px;
+}
+.stat2{
+    color: gray;
+}
+.p6{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+
+}
+.button6 {
+  padding: 10px 20px;
+  width:200px;
+  margin-left: 75px;
+  background-color: rgba(183, 29, 249, 0.8);
+  color: white;
+  margin-top: 20px;
+  margin-bottom: 50px;
+  border: none;
+  border-radius: 15px;
+}
+ 
+
